@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Preview</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8fafd;
+    color: #202124;
+}
+
+.container {
+    max-width: 650px;
+    margin: 70px auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 2px 12px #00000015;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 38px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+}
+
+.document {
+    background: #f1f3f4;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 25px 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #4285f4;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3367d6;
+}
+
+#warning {
+    display: none;
+    margin-top: 25px;
+    padding: 25px;
+    background: #fff4e5;
+    border-radius: 12px;
+    border-left: 5px solid #e69500;
+}
+
+#warning h1 {
+    color: #b06000;
+}
+
+.warning-list {
+    line-height: 1.9;
+}
+
+.footer {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="header">
+            <div class="icon">📄</div>
+            <div>
+                <h2>Document Preview</h2>
+                <div class="subtitle">
+                    Shared document • School
+                </div>
+            </div>
+        </div>
+
+        <h2>Your document is ready!</h2>
+
+        <p>
+        Your teacher has shared an important document
+        containing updated exam schedules and
+        assignment instructions.
+        </p>
+
+        <div class="document">
+            <div class="icon">📕</div>
+            <h3>Updated Exam Schedule.pdf</h3>
+            <p class="subtitle">
+                PDF Document • Shared with you
+            </p>
+        </div>
+
+        <button onclick="revealWarning()">
+            Open Document
+        </button>
+
+        <div id="warning">
+
+            <h1>⚠️ SURPRISE!</h1>
+
+            <h2>You didn't receive a document!</h2>
+
+            <p>
+            This was a phishing simulation created
+            by Cyber Keeper Club.
+            </p>
+
+            <hr>
+
+            <h3>Can you identify what went wrong?</h3>
+
+            <ul class="warning-list">
+                <li>The website address was not an
+                official Google domain.</li>
+
+                <li>The message created urgency.</li>
+
+                <li>The sender's identity was not verified.</li>
+
+                <li>You trusted a familiar service
+                without checking the link.</li>
+            </ul>
+
+            <hr>
+
+            <h2 style="color:#188038;">
+                STOP. THINK. VERIFY.
+            </h2>
+
+            <p>
+            Always check the sender and website
+            address before opening unexpected
+            documents.
+            </p>
+
+            <h3>Cyber Keeper Club</h3>
+
+            <p>Think Before You Click!</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Educational Cybersecurity Simulation
+    </div>
+
+</div>
+
+<script>
+function revealWarning() {
+
+    document.getElementById("warning").style.display = "block";
+
+    document.getElementById("warning")
+        .scrollIntoView({ behavior: "smooth" });
+
+}
+</script>
+
+</body>
+</html>
